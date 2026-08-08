@@ -1,0 +1,31 @@
+body{
+    background-color: rgb(154, 117, 32);
+}
+.card img{
+    height: 280px;
+    object-fit: cover;
+
+}
+
+section{
+    padding: 60px 0;
+}
+
+.navbar{
+    box-shadow: 0px 2px 8px rgba(o,o,o,o.15);
+}
+
+.card{
+    transition: 0.3s;
+}
+
+.card:hover{
+    transform: scale(1.03);
+}
+
+footer{
+    background-color:#ffffff
+    color:red;
+    text-align:center;
+    padding:20px;
+}
